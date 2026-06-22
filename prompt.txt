@@ -1,0 +1,54 @@
+please  a simple React ( vite ) + javascript app.
+follow the following guidelines:
+
+
+1 use react router v7 using <BrowerRouter> <router>
+
+2 make  a constant file for all API endpoints as well as frontend routes
+
+3. Use single Axies instance for all API calls.
+
+4. tailwind CSS v4 (strictly v4) for styling.
+
+5. use shadcn/ui component library for basic component like input, button,.............
+
+6. use react-toastify libnrary for toasts (create a centralized utility for it.)
+
+7. manage error handling using try..catch  and use errorToast instance to show error or successToast instance to show success  messages
+
+8. store environment variables in .env
+
+9.have  a src folder.
+  Inside src folder, have these folders:
+       API
+       component
+       hooks
+       libnrary
+       pages
+       constant
+       utils
+
+10.  no need to have :
+    state management libnrary or context API
+    protected  routes
+    any validator or provider for forms
+
+11. About the frontend:
+  It will have 
+    Homepage
+      - basic welcome section and then list products(10)
+        - use https://dummyjson.com/products?limit=100(use any random 10 products)
+     - The search box at top with search button
+     - Type anything in search box and then hit search - it will redirect to/find?q={{searchText}}
+
+    search pages
+       - it will show list of products
+           - use https://dummyjson.com/products/search?q={{searchText}}
+           - clicking on any products will redirect the user to /view/{{product-id}}
+
+        view pages
+         - it will show the information of the product
+            - use https://dummyjson.com/product/{{product-id}}
+
+    there will be a navbar with home button, search box will also be on that navbar only.
+    this will be visible  to all the pages, so lets make a layout for it.
